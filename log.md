@@ -74,3 +74,11 @@ Verbs: `ingest`, `query`, `lint`, `update`, `compose`, `restructure`
   damage-control-jokes
 - NOTE: values-worksheet.xlsx could not be text-extracted; treated as the M3 values
   inventory and noted as such on values-alignment.md / source page
+
+## [2026-07-06] ingest | Fable Guide — Working with Claude Fable 5 (ai_models)
+- Read raw/ai_models/fable_guide.md (essay on agentic-coding prompting technique, organized around a "map vs. territory" / unknowns framework)
+- Created source-fable-guide.md (source summary), unknowns-framework.md (map/territory, 4 quadrants of knowns/unknowns), fable-prompting-techniques.md (technique catalog by project phase: pre/during/post-implementation)
+- Created prompt-library.md per user request: situation -> technique -> example prompt table, covering blind spot pass, brainstorm/prototype, interview, references, implementation plan, implementation notes, pitches/explainers, quizzes
+- Added new "Topic: Working with Claude / Fable (AI Models)" section to index.md and overview.md; updated top-of-file summaries in both to mention 3 topic areas
+- Broadened CLAUDE.md Domain Context to describe this third topic and its Prompt Library as the playbook-equivalent entry point
+- NOTE: this topic is unrelated to the existing executive-leadership (Humor/Credibility) topics — flagged as a separate domain, not cross-linked beyond the index/overview

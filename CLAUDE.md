@@ -145,9 +145,10 @@ When the user asks for a health check:
 > gives the LLM context about the subject matter so it can ingest, link, and
 > synthesize intelligently.
 
-This wiki covers **executive-leadership skills**, distilled from Cornell courses. It
-currently holds two topic areas, each with a "playbook" page for applying the principles
-to a specific situation the user provides:
+This wiki covers **executive-leadership skills**, distilled from Cornell courses, plus a
+third topic area on working effectively with Claude/Fable for agentic coding. Each topic
+has a "playbook"-style page for applying its principles to a specific situation the user
+provides:
 
 **1. Effective Humor (CAS551)** — using humor as a deliberate tool of influence,
 persuasion, tension-breaking, and damage control. Built on **Cicero** (practitioner) and
@@ -168,8 +169,20 @@ promises vs. values, and self vs. team — then route to the matching page/tool 
 requests, commit-to-commit/counter-offer, at-risk message, apology, values 3–5,
 middle-manager's dilemma, etc.).
 
-**Shared discipline:** both topics converge on an **apology-first, own-it-clearly**
-approach to recovery (see the user feedback memory on clean, apology-first messaging).
+**3. Working with Claude / Fable (AI Models)** — getting high-quality results from
+Claude Fable 5 on agentic coding tasks, based on the "map vs. territory" idea that work
+is bottlenecked by the user's ability to surface their own unknowns, not by model
+capability. *Intended use:* given a situation (unfamiliar codebase area, fuzzy design
+taste, ambiguous scope, mid-implementation edge case, need for buy-in, post-session
+review), pick the matching technique from the
+[Unknowns Framework](wiki/unknowns-framework.md) /
+[Fable Prompting Techniques](wiki/fable-prompting-techniques.md) and adapt the matching
+example from the [Prompt Library](wiki/prompt-library.md).
+
+**Shared discipline (topics 1–2):** both leadership topics converge on an
+**apology-first, own-it-clearly** approach to recovery (see the user feedback memory on
+clean, apology-first messaging). Topic 3 is an unrelated domain (working with an AI
+coding agent rather than people).
 
 ## Important Rules
 

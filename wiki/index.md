@@ -10,7 +10,8 @@ updated: 2026-06-19
 # Wiki Index
 
 The master catalog of this wiki. Every page is linked from here. This wiki covers
-**executive-leadership skills**, currently two topic areas: **Humor** and **Credibility**.
+**executive-leadership skills** (**Humor** and **Credibility**) plus a third area on
+**working with Claude / Fable** for agentic coding.
 
 ## Overview
 
@@ -52,6 +53,15 @@ The master catalog of this wiki. Every page is linked from here. This wiki cover
 
 **Entities:** [Tony Simons](tony-simons.md)
 **Source:** [LSM586 — Leading With Credibility](source-lsm586-course.md)
+
+---
+
+## Topic: Working with Claude / Fable (AI Models)
+
+**Start here:** [Source: Fable Guide](source-fable-guide.md) · [Prompt Library](prompt-library.md)
+
+**Principles:** [The Unknowns Framework](unknowns-framework.md) ·
+[Fable Prompting Techniques](fable-prompting-techniques.md)
 
 ---
 

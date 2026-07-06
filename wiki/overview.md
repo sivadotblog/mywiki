@@ -9,9 +9,11 @@ updated: 2026-06-19
 
 # Overview
 
-This wiki covers **executive-leadership skills**, distilled from Cornell courses. It
-currently holds two topic areas, each with a "playbook" page that turns the principles
-into action when you supply a specific situation.
+This wiki covers **executive-leadership skills**, distilled from Cornell courses, plus a
+separate area on working effectively with Claude/Fable for agentic coding. The
+leadership topics each have a "playbook" page that turns principles into action when you
+supply a specific situation; the Fable topic has a [Prompt Library](prompt-library.md)
+that plays the same role.
 
 ## 1. Effective Humor (CAS551)
 
@@ -43,10 +45,23 @@ your word (keep promises + act on stated values). It is the foundation of trust 
   [Credibility Habits](credibility-habits.md)
 - **Do it:** [Credibility Playbook (Situation Guide)](credibility-playbook.md)
 
-## How the two connect
+## 3. Working with Claude / Fable (AI Models)
 
-Both treat communication as a skill and converge on an **apology-first, own-it-clearly**
-discipline for recovery — compare [Repairing Commitments](repairing-commitments.md)
-(credibility) with [Damage-Control Jokes](damage-control-jokes.md) (humor).
+How to get high-quality results from Claude Fable 5 on agentic coding tasks: the work is
+bottlenecked by how well you surface your own **unknowns**, not by model capability. See
+[The Unknowns Framework](unknowns-framework.md) (map vs. territory; known/unknown knowns
+vs. unknowns) and [Fable Prompting Techniques](fable-prompting-techniques.md) (blind spot
+pass, brainstorm/prototype, interview, references, implementation plans/notes, pitches,
+quizzes).
+
+- **Do it:** [Prompt Library](prompt-library.md) — situation → technique → example prompt
+
+## How the topics connect
+
+The two leadership topics treat communication as a skill and converge on an
+**apology-first, own-it-clearly** discipline for recovery — compare
+[Repairing Commitments](repairing-commitments.md) (credibility) with
+[Damage-Control Jokes](damage-control-jokes.md) (humor). The Fable topic is a separate,
+unrelated domain (working with an AI coding agent rather than people).
 
 See the [Index](index.md) for the full catalog of pages.
