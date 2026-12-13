@@ -2,50 +2,70 @@
 
 This file is the **schema** — it tells any LLM agent how this wiki is structured and how to maintain it. The wiki is general-purpose and **not tied to any specific technology or domain**. Edit the "Domain Context" section below to describe whatever this particular wiki covers.
 
-## Architecture (Three Layers)
+## Architecture (OpenWiki OKF v0.2 Layout)
 
 ```
-my_docs/
-├── CLAUDE.md          ← Schema (you are here)
-├── log.md             ← Chronological operations log
-├── raw/               ← Immutable source documents
-├── wiki/              ← LLM-maintained knowledge base (flat *.md)
-└── output/            ← Ephemeral composed deliverables
+mywiki/
+├── AGENTS.md                       ← OpenWiki agent retrieval protocol
+├── CLAUDE.md                       ← Schema & domain context (you are here)
+├── log.md                          ← Chronological operations log
+├── .github/workflows/
+│   ├── pages.yml                   ← Publishes openwiki/ to GitHub Pages via openwiki visualize --export
+│   └── openwiki-update.yml         ← Scheduled/manual OpenWiki refresh workflow
+├── raw/                            ← Immutable source documents
+├── openwiki/                       ← Hierarchical OpenWiki (OKF v0.2) knowledge base
+│   ├── index.md                    ← Root OKF v0.2 catalog
+│   ├── quickstart.md               ← Entry point & domain navigation hub
+│   ├── .last-update.json           ← OpenWiki run metadata
+│   ├── .page-manifest.json         ← SHA-256 page manifest
+│   ├── pqc/                        ← PQC Standard + gcp/, azure/, enterprise/ SOPs
+│   ├── leadership/                 ← humor/ (CAS551) & credibility/ (LSM586)
+│   └── ai-models/                  ← Claude / Fable guides & prompt library
+└── output/                         ← Ephemeral composed deliverables
 ```
 
 **raw/** — Immutable. The LLM reads but NEVER modifies these.  
-**wiki/** — The LLM owns this entirely. Creates, updates, cross-references.  
-**output/** — Composed deliverables synthesized from wiki. Ephemeral — can be deleted and regenerated.  
-**CLAUDE.md** — This schema. Conventions and workflows. Co-evolved by human + LLM.
+**openwiki/** — Hierarchical OpenWiki (OKF v0.2) knowledge base. Visualized & published to GitHub Pages via `npx --yes openwiki@0.9.0 visualize openwiki --export _site`.  
+**output/** — Composed deliverables synthesized from `openwiki/`. Ephemeral — can be deleted and regenerated.  
+**AGENTS.md / CLAUDE.md** — OpenWiki agent instructions, schema, conventions, and domain context.
 
 **Data flow (one-way):**
 ```
-raw/ ──ingest──► wiki/ ──compose──► output/
+raw/ ──ingest──► openwiki/ ──compose──► output/
+                    │
+                    └──openwiki visualize --export──► GitHub Pages (_site/)
 ```
-`output/` reads from `wiki/` but NEVER writes back to it.
+`output/` reads from `openwiki/` but NEVER writes back to it.
 
 ## Conventions
 
-### Page Format
+### Page Format (OpenWiki OKF v0.2)
 
-Every wiki page MUST have YAML frontmatter:
+Every content page under `openwiki/` MUST have OpenWiki YAML frontmatter:
 
 ```yaml
 ---
+type: Quickstart | Standard | Runbook | Playbook | Concept | Entity | Source
 title: "Page Title"
-category: concept | entity | source | comparison
+description: "Concise one-sentence summary shown in index.md and graph tooltips."
 tags: [tag1, tag2]
-sources: [raw/filename.md]
-created: YYYY-MM-DD
-updated: YYYY-MM-DD
+verified:
+  - by: openwiki/0.9.0
+    at: YYYY-MM-DDTHH:MM:SS.000Z
+sources:
+  - id: openwiki-source-<hash>
+    resource: repo://raw/filename.md
+generated: { by: "antigravity", at: "YYYY-MM-DDTHH:MM:SS.000Z" }
 ---
 ```
 
+Every directory under `openwiki/` MUST have an `index.md` listing `# Files` and `# Directories` (`openwiki/index.md` includes `okf_version: "0.2"` frontmatter).
+
 ### Linking
 
-- Use relative markdown links: `[Topic Name](topic-name.md)`
+- Use relative markdown links across the `openwiki/` hierarchy (e.g., `../standard.md`, `../../pqc/enterprise/valkey.md`)
 - Every page should have at least one inbound link from another page
-- The index.md must link to every page in the wiki
+- Every folder's `index.md` must link to every file and subdirectory inside it
 
 ### Naming
 
@@ -154,16 +174,16 @@ has a playbook- or standard-style entry point:
 persuasion, tension-breaking, and damage control. Built on **Cicero** (practitioner) and
 **Quintilian** (theorist). *Intended use:* given a situation, produce a *constructive*
 joke (serves a goal, preserves dignity, builds sympathy, avoids harm). Follow the
-[Constructive Joke Playbook](wiki/constructive-joke-playbook.md): run GABCD → pick mode
+[Constructive Joke Playbook](openwiki/leadership/humor/constructive-joke-playbook.md): run GABCD → pick mode
 (attack vs. damage control) → read the room & check safety → choose target/flavor/format
-→ draft → self-score against the [Joke Scoring Rubric](wiki/joke-scoring-rubric.md) (aim
+→ draft → self-score against the [Joke Scoring Rubric](openwiki/leadership/humor/joke-scoring-rubric.md) (aim
 4–5 on Effectiveness, Influence, Attention, Sympathy). Present the joke with *why it
 fits* and *its risk*.
 
 **2. Leading With Credibility (LSM586)** — building **behavioral integrity** (being seen
 to live by your word) by **Tony Simons**. *Intended use:* given a situation, guide the
 user with the right principle and tool. Follow the
-[Credibility Playbook](wiki/credibility-playbook.md): diagnose where they are in the
+[Credibility Playbook](openwiki/leadership/credibility/credibility-playbook.md): diagnose where they are in the
 commitment lifecycle (making / managing / repairing a promise), whether it's about
 promises vs. values, and self vs. team — then route to the matching page/tool (effective
 requests, commit-to-commit/counter-offer, at-risk message, apology, values 3–5,
@@ -175,17 +195,17 @@ is bottlenecked by the user's ability to surface their own unknowns, not by mode
 capability. *Intended use:* given a situation (unfamiliar codebase area, fuzzy design
 taste, ambiguous scope, mid-implementation edge case, need for buy-in, post-session
 review), pick the matching technique from the
-[Unknowns Framework](wiki/unknowns-framework.md) /
-[Fable Prompting Techniques](wiki/fable-prompting-techniques.md) and adapt the matching
-example from the [Prompt Library](wiki/prompt-library.md).
+[Unknowns Framework](openwiki/ai-models/unknowns-framework.md) /
+[Fable Prompting Techniques](openwiki/ai-models/fable-prompting-techniques.md) and adapt the matching
+example from the [Prompt Library](openwiki/ai-models/prompt-library.md).
 
 **4. Post-Quantum Cryptography (PQC) for Enterprise Data Platforms** — normative
 compliance standard (`STD-DATA-PQC-001`) and 26 platform-specific SOPs covering all GCP
 and Azure data platforms plus Snowflake, Databricks Unity Catalog, Oracle Database,
 Microsoft SQL Server, SSIS, SSRS, MongoDB Atlas, and Valkey. *Intended use:* start from
-[Enterprise PQC Standard for Data Platforms](wiki/pqc-data-platform-standard.md) to
+[Enterprise PQC Standard for Data Platforms](openwiki/pqc/standard.md) to
 classify `COMPLIANT` vs. `TRANSITIONAL` vs. `NON-COMPLIANT` posture across `PQC-T/R/K/I/A`
-controls, then route to the matching `wiki/pqc-sop-*.md` runbook for discovery, gap
+controls, then route to the matching `openwiki/pqc/{gcp,azure,enterprise}/*.md` runbook for discovery, gap
 analysis, wave planning, execution, verification, and user/app team FAQs.
 
 **Shared discipline (topics 1–2):** both leadership topics converge on an

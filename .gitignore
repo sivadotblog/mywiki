@@ -1,1 +1,5 @@
 .tokensave/
+.DS_Store
+**/.DS_Store
+_site/
+openwiki/.run.json

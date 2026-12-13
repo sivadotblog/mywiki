@@ -1,0 +1,432 @@
+{
+  "schemaVersion": 1,
+  "pages": {
+    "/openwiki/ai-models/fable-prompting-techniques.md": {
+      "pageVersion": "sha256:c0e3cd0393fbe7299ee12c089017080ceba59e983b15cce378c34772af7905a4",
+      "completedBy": "antigravity",
+      "completedRunId": "8e30222f-f6c5-405c-9e34-d9aeae6745fe",
+      "gitHead": "c3d97ac9279343501fd5aad1fd673b7c656bfb3c",
+      "sourceFingerprint": "sha256:952a8d527eae77399be904e08760560de208c5a1d207bdb0cdbc15cc8a0514e4"
+    },
+    "/openwiki/ai-models/prompt-library.md": {
+      "pageVersion": "sha256:10d47c0814e2f56c26ad026c141d01bdc5cebfd07a15778c4bd82ece82dec471",
+      "completedBy": "antigravity",
+      "completedRunId": "8e30222f-f6c5-405c-9e34-d9aeae6745fe",
+      "gitHead": "c3d97ac9279343501fd5aad1fd673b7c656bfb3c",
+      "sourceFingerprint": "sha256:952a8d527eae77399be904e08760560de208c5a1d207bdb0cdbc15cc8a0514e4"
+    },
+    "/openwiki/ai-models/source-fable-guide.md": {
+      "pageVersion": "sha256:5f8bfc100bbdc86f4863e7f4ca008bce1c3a657d25d5178c8f0458ad5a49e9e8",
+      "completedBy": "antigravity",
+      "completedRunId": "8e30222f-f6c5-405c-9e34-d9aeae6745fe",
+      "gitHead": "c3d97ac9279343501fd5aad1fd673b7c656bfb3c",
+      "sourceFingerprint": "sha256:952a8d527eae77399be904e08760560de208c5a1d207bdb0cdbc15cc8a0514e4"
+    },
+    "/openwiki/ai-models/unknowns-framework.md": {
+      "pageVersion": "sha256:bb61f12700c5cd4ee858b2486b490c9fe9f23c5dc6f0366d80d5695a12bba251",
+      "completedBy": "antigravity",
+      "completedRunId": "8e30222f-f6c5-405c-9e34-d9aeae6745fe",
+      "gitHead": "c3d97ac9279343501fd5aad1fd673b7c656bfb3c",
+      "sourceFingerprint": "sha256:952a8d527eae77399be904e08760560de208c5a1d207bdb0cdbc15cc8a0514e4"
+    },
+    "/openwiki/leadership/credibility/assessing-credibility.md": {
+      "pageVersion": "sha256:6a9937a0b926da944108c811c84e6b6273a63acf28c2abb65eba6c3db66cf341",
+      "completedBy": "antigravity",
+      "completedRunId": "8e30222f-f6c5-405c-9e34-d9aeae6745fe",
+      "gitHead": "c3d97ac9279343501fd5aad1fd673b7c656bfb3c",
+      "sourceFingerprint": "sha256:952a8d527eae77399be904e08760560de208c5a1d207bdb0cdbc15cc8a0514e4"
+    },
+    "/openwiki/leadership/credibility/behavioral-integrity.md": {
+      "pageVersion": "sha256:dc8d12a104d7476465a70c2ac9e9e54427c074908d222d08bac6b961adc6eddf",
+      "completedBy": "antigravity",
+      "completedRunId": "8e30222f-f6c5-405c-9e34-d9aeae6745fe",
+      "gitHead": "c3d97ac9279343501fd5aad1fd673b7c656bfb3c",
+      "sourceFingerprint": "sha256:952a8d527eae77399be904e08760560de208c5a1d207bdb0cdbc15cc8a0514e4"
+    },
+    "/openwiki/leadership/credibility/credibility-habits.md": {
+      "pageVersion": "sha256:c18523966f0fddce9cd6f7ce985e7b61f2b49f8f635e99ed650611a7583840f3",
+      "completedBy": "antigravity",
+      "completedRunId": "8e30222f-f6c5-405c-9e34-d9aeae6745fe",
+      "gitHead": "c3d97ac9279343501fd5aad1fd673b7c656bfb3c",
+      "sourceFingerprint": "sha256:952a8d527eae77399be904e08760560de208c5a1d207bdb0cdbc15cc8a0514e4"
+    },
+    "/openwiki/leadership/credibility/credibility-playbook.md": {
+      "pageVersion": "sha256:b9fa8ab21eb02c9f0e100f2205ec336742d3309ec87fbec9141eb1a46d8c8ba0",
+      "completedBy": "antigravity",
+      "completedRunId": "8e30222f-f6c5-405c-9e34-d9aeae6745fe",
+      "gitHead": "c3d97ac9279343501fd5aad1fd673b7c656bfb3c",
+      "sourceFingerprint": "sha256:952a8d527eae77399be904e08760560de208c5a1d207bdb0cdbc15cc8a0514e4"
+    },
+    "/openwiki/leadership/credibility/effective-requests.md": {
+      "pageVersion": "sha256:6029910f0a83fabd9cf6f097768438c27f43380f961bf56915be56472c1293b1",
+      "completedBy": "antigravity",
+      "completedRunId": "8e30222f-f6c5-405c-9e34-d9aeae6745fe",
+      "gitHead": "c3d97ac9279343501fd5aad1fd673b7c656bfb3c",
+      "sourceFingerprint": "sha256:952a8d527eae77399be904e08760560de208c5a1d207bdb0cdbc15cc8a0514e4"
+    },
+    "/openwiki/leadership/credibility/high-credibility-teams.md": {
+      "pageVersion": "sha256:214afe64c7601724a0eb6c580395cf1d9128891ff8918aac5dd27995900307d6",
+      "completedBy": "antigravity",
+      "completedRunId": "8e30222f-f6c5-405c-9e34-d9aeae6745fe",
+      "gitHead": "c3d97ac9279343501fd5aad1fd673b7c656bfb3c",
+      "sourceFingerprint": "sha256:952a8d527eae77399be904e08760560de208c5a1d207bdb0cdbc15cc8a0514e4"
+    },
+    "/openwiki/leadership/credibility/integrity-dividend.md": {
+      "pageVersion": "sha256:864afb733558b0ec0b85ec9afdef0b85be40438f3609f79f5f124bb1e860ccc2",
+      "completedBy": "antigravity",
+      "completedRunId": "8e30222f-f6c5-405c-9e34-d9aeae6745fe",
+      "gitHead": "c3d97ac9279343501fd5aad1fd673b7c656bfb3c",
+      "sourceFingerprint": "sha256:952a8d527eae77399be904e08760560de208c5a1d207bdb0cdbc15cc8a0514e4"
+    },
+    "/openwiki/leadership/credibility/making-keepable-promises.md": {
+      "pageVersion": "sha256:26bd0efc1ed0e973389a128035d0188c81dab8ab05542123ae2015fdc4a21351",
+      "completedBy": "antigravity",
+      "completedRunId": "8e30222f-f6c5-405c-9e34-d9aeae6745fe",
+      "gitHead": "c3d97ac9279343501fd5aad1fd673b7c656bfb3c",
+      "sourceFingerprint": "sha256:952a8d527eae77399be904e08760560de208c5a1d207bdb0cdbc15cc8a0514e4"
+    },
+    "/openwiki/leadership/credibility/repairing-commitments.md": {
+      "pageVersion": "sha256:4c3c2f469dd5ac60e87e66f47571c2967dd398e51168094cee6e0b773ff9cf20",
+      "completedBy": "antigravity",
+      "completedRunId": "8e30222f-f6c5-405c-9e34-d9aeae6745fe",
+      "gitHead": "c3d97ac9279343501fd5aad1fd673b7c656bfb3c",
+      "sourceFingerprint": "sha256:952a8d527eae77399be904e08760560de208c5a1d207bdb0cdbc15cc8a0514e4"
+    },
+    "/openwiki/leadership/credibility/source-lsm586-course.md": {
+      "pageVersion": "sha256:5b1e6799e784b1042582c10e60bdb4be466f8910a8ccf9ca11698db8637661a1",
+      "completedBy": "antigravity",
+      "completedRunId": "8e30222f-f6c5-405c-9e34-d9aeae6745fe",
+      "gitHead": "c3d97ac9279343501fd5aad1fd673b7c656bfb3c",
+      "sourceFingerprint": "sha256:952a8d527eae77399be904e08760560de208c5a1d207bdb0cdbc15cc8a0514e4"
+    },
+    "/openwiki/leadership/credibility/tony-simons.md": {
+      "pageVersion": "sha256:b0ce5c708f0726667ba7a3f48605c4f239dedda9ed2527bb7692863300c52954",
+      "completedBy": "antigravity",
+      "completedRunId": "8e30222f-f6c5-405c-9e34-d9aeae6745fe",
+      "gitHead": "c3d97ac9279343501fd5aad1fd673b7c656bfb3c",
+      "sourceFingerprint": "sha256:952a8d527eae77399be904e08760560de208c5a1d207bdb0cdbc15cc8a0514e4"
+    },
+    "/openwiki/leadership/credibility/values-alignment.md": {
+      "pageVersion": "sha256:fe3e8d7f23ee5584c7c6def525fa6ae8b8cbe1fdb9c1881003251b42eac4c444",
+      "completedBy": "antigravity",
+      "completedRunId": "8e30222f-f6c5-405c-9e34-d9aeae6745fe",
+      "gitHead": "c3d97ac9279343501fd5aad1fd673b7c656bfb3c",
+      "sourceFingerprint": "sha256:952a8d527eae77399be904e08760560de208c5a1d207bdb0cdbc15cc8a0514e4"
+    },
+    "/openwiki/leadership/humor/cicero.md": {
+      "pageVersion": "sha256:9061243ede0b3f40d0ebe042f2793237e2bc5d19aeda997591daffeb8edf9997",
+      "completedBy": "antigravity",
+      "completedRunId": "8e30222f-f6c5-405c-9e34-d9aeae6745fe",
+      "gitHead": "c3d97ac9279343501fd5aad1fd673b7c656bfb3c",
+      "sourceFingerprint": "sha256:952a8d527eae77399be904e08760560de208c5a1d207bdb0cdbc15cc8a0514e4"
+    },
+    "/openwiki/leadership/humor/constructive-joke-playbook.md": {
+      "pageVersion": "sha256:b26bfc3dd0efbc53f648df8afeb504ad258ac2f7047516a4ac6a80609398fd68",
+      "completedBy": "antigravity",
+      "completedRunId": "8e30222f-f6c5-405c-9e34-d9aeae6745fe",
+      "gitHead": "c3d97ac9279343501fd5aad1fd673b7c656bfb3c",
+      "sourceFingerprint": "sha256:952a8d527eae77399be904e08760560de208c5a1d207bdb0cdbc15cc8a0514e4"
+    },
+    "/openwiki/leadership/humor/damage-control-jokes.md": {
+      "pageVersion": "sha256:83f4e1ce1eb6bb57eed408db2a367c83f0480a1e4d0e23bd29cbb9179b539504",
+      "completedBy": "antigravity",
+      "completedRunId": "8e30222f-f6c5-405c-9e34-d9aeae6745fe",
+      "gitHead": "c3d97ac9279343501fd5aad1fd673b7c656bfb3c",
+      "sourceFingerprint": "sha256:952a8d527eae77399be904e08760560de208c5a1d207bdb0cdbc15cc8a0514e4"
+    },
+    "/openwiki/leadership/humor/effective-humor.md": {
+      "pageVersion": "sha256:bfff75c55734b0a081d84fa71b7953a08a44ab8cfe01f097c41ee08185edbe9d",
+      "completedBy": "antigravity",
+      "completedRunId": "8e30222f-f6c5-405c-9e34-d9aeae6745fe",
+      "gitHead": "c3d97ac9279343501fd5aad1fd673b7c656bfb3c",
+      "sourceFingerprint": "sha256:952a8d527eae77399be904e08760560de208c5a1d207bdb0cdbc15cc8a0514e4"
+    },
+    "/openwiki/leadership/humor/fundamentals-of-laughter.md": {
+      "pageVersion": "sha256:1a318224b689c0d5f6ec8fa9ef1f4a57f5a0c95ed1c374b9238af599d64978e7",
+      "completedBy": "antigravity",
+      "completedRunId": "8e30222f-f6c5-405c-9e34-d9aeae6745fe",
+      "gitHead": "c3d97ac9279343501fd5aad1fd673b7c656bfb3c",
+      "sourceFingerprint": "sha256:952a8d527eae77399be904e08760560de208c5a1d207bdb0cdbc15cc8a0514e4"
+    },
+    "/openwiki/leadership/humor/gabcd-checklist.md": {
+      "pageVersion": "sha256:72dd7a1c1cf7ea1f01fc075a08964659a5a1972a92d120916d5e21db46069c35",
+      "completedBy": "antigravity",
+      "completedRunId": "8e30222f-f6c5-405c-9e34-d9aeae6745fe",
+      "gitHead": "c3d97ac9279343501fd5aad1fd673b7c656bfb3c",
+      "sourceFingerprint": "sha256:952a8d527eae77399be904e08760560de208c5a1d207bdb0cdbc15cc8a0514e4"
+    },
+    "/openwiki/leadership/humor/handling-misfires.md": {
+      "pageVersion": "sha256:af032639cd7804e45515ca9958642fcb3bccce9690d3108629a2c063c2a690d4",
+      "completedBy": "antigravity",
+      "completedRunId": "8e30222f-f6c5-405c-9e34-d9aeae6745fe",
+      "gitHead": "c3d97ac9279343501fd5aad1fd673b7c656bfb3c",
+      "sourceFingerprint": "sha256:952a8d527eae77399be904e08760560de208c5a1d207bdb0cdbc15cc8a0514e4"
+    },
+    "/openwiki/leadership/humor/humor-spectrum.md": {
+      "pageVersion": "sha256:d4f1b2ce70384a51f81731606e10976227f8e886c8baaf3df7626c874ca2c0e9",
+      "completedBy": "antigravity",
+      "completedRunId": "8e30222f-f6c5-405c-9e34-d9aeae6745fe",
+      "gitHead": "c3d97ac9279343501fd5aad1fd673b7c656bfb3c",
+      "sourceFingerprint": "sha256:952a8d527eae77399be904e08760560de208c5a1d207bdb0cdbc15cc8a0514e4"
+    },
+    "/openwiki/leadership/humor/joke-cost-benefit.md": {
+      "pageVersion": "sha256:a084a5e293bb82a2f2ff070cb347c4062c7b5f91313c1eee0e7cfe2e4cc3f24d",
+      "completedBy": "antigravity",
+      "completedRunId": "8e30222f-f6c5-405c-9e34-d9aeae6745fe",
+      "gitHead": "c3d97ac9279343501fd5aad1fd673b7c656bfb3c",
+      "sourceFingerprint": "sha256:952a8d527eae77399be904e08760560de208c5a1d207bdb0cdbc15cc8a0514e4"
+    },
+    "/openwiki/leadership/humor/joke-formats.md": {
+      "pageVersion": "sha256:d56b2fb4ec46cdab90a57e071ec5ff54b8a224e6182752a6f38c65fcfd126af2",
+      "completedBy": "antigravity",
+      "completedRunId": "8e30222f-f6c5-405c-9e34-d9aeae6745fe",
+      "gitHead": "c3d97ac9279343501fd5aad1fd673b7c656bfb3c",
+      "sourceFingerprint": "sha256:952a8d527eae77399be904e08760560de208c5a1d207bdb0cdbc15cc8a0514e4"
+    },
+    "/openwiki/leadership/humor/joke-safety.md": {
+      "pageVersion": "sha256:a2536507903e7408e855965ddf2515b831485d7bc6067b2f97cdd210a370a8d0",
+      "completedBy": "antigravity",
+      "completedRunId": "8e30222f-f6c5-405c-9e34-d9aeae6745fe",
+      "gitHead": "c3d97ac9279343501fd5aad1fd673b7c656bfb3c",
+      "sourceFingerprint": "sha256:952a8d527eae77399be904e08760560de208c5a1d207bdb0cdbc15cc8a0514e4"
+    },
+    "/openwiki/leadership/humor/joke-scoring-rubric.md": {
+      "pageVersion": "sha256:619c48b2310bf322b5b0993e72c30394d5446bd16180c886aa06a8c28016ab68",
+      "completedBy": "antigravity",
+      "completedRunId": "8e30222f-f6c5-405c-9e34-d9aeae6745fe",
+      "gitHead": "c3d97ac9279343501fd5aad1fd673b7c656bfb3c",
+      "sourceFingerprint": "sha256:952a8d527eae77399be904e08760560de208c5a1d207bdb0cdbc15cc8a0514e4"
+    },
+    "/openwiki/leadership/humor/jokes-on-attack.md": {
+      "pageVersion": "sha256:dc75300126547da3ffa1139718c0750542eab21e61fbb4cb9e5cc7759ff9541c",
+      "completedBy": "antigravity",
+      "completedRunId": "8e30222f-f6c5-405c-9e34-d9aeae6745fe",
+      "gitHead": "c3d97ac9279343501fd5aad1fd673b7c656bfb3c",
+      "sourceFingerprint": "sha256:952a8d527eae77399be904e08760560de208c5a1d207bdb0cdbc15cc8a0514e4"
+    },
+    "/openwiki/leadership/humor/quintilian.md": {
+      "pageVersion": "sha256:7cb23a8a0e52249178c494d71ccc263c80df0e4c17b091161dea492346ea50dc",
+      "completedBy": "antigravity",
+      "completedRunId": "8e30222f-f6c5-405c-9e34-d9aeae6745fe",
+      "gitHead": "c3d97ac9279343501fd5aad1fd673b7c656bfb3c",
+      "sourceFingerprint": "sha256:952a8d527eae77399be904e08760560de208c5a1d207bdb0cdbc15cc8a0514e4"
+    },
+    "/openwiki/leadership/humor/reading-the-room.md": {
+      "pageVersion": "sha256:192b74999aa1e4a4dcc496c2b1d8aea8b4ce35e0d86c78477b79ba38c9c2e47b",
+      "completedBy": "antigravity",
+      "completedRunId": "8e30222f-f6c5-405c-9e34-d9aeae6745fe",
+      "gitHead": "c3d97ac9279343501fd5aad1fd673b7c656bfb3c",
+      "sourceFingerprint": "sha256:952a8d527eae77399be904e08760560de208c5a1d207bdb0cdbc15cc8a0514e4"
+    },
+    "/openwiki/leadership/humor/riffing-and-memes.md": {
+      "pageVersion": "sha256:39ec05a8b4cb1084fd56b36e77e1d642afc83fda0f1f12f4e65bdb7368cd8510",
+      "completedBy": "antigravity",
+      "completedRunId": "8e30222f-f6c5-405c-9e34-d9aeae6745fe",
+      "gitHead": "c3d97ac9279343501fd5aad1fd673b7c656bfb3c",
+      "sourceFingerprint": "sha256:952a8d527eae77399be904e08760560de208c5a1d207bdb0cdbc15cc8a0514e4"
+    },
+    "/openwiki/leadership/humor/source-cas551-course.md": {
+      "pageVersion": "sha256:f38b5e06eeec864c8c36dc47e5de2c13122084e513012de3971429f2c16734ca",
+      "completedBy": "antigravity",
+      "completedRunId": "8e30222f-f6c5-405c-9e34-d9aeae6745fe",
+      "gitHead": "c3d97ac9279343501fd5aad1fd673b7c656bfb3c",
+      "sourceFingerprint": "sha256:952a8d527eae77399be904e08760560de208c5a1d207bdb0cdbc15cc8a0514e4"
+    },
+    "/openwiki/pqc/azure/azure-sql.md": {
+      "pageVersion": "sha256:a6deffb043fb53b7b1a477feeea255b4faf55486f5adfb55bc8ed7975323a179",
+      "completedBy": "antigravity",
+      "completedRunId": "8e30222f-f6c5-405c-9e34-d9aeae6745fe",
+      "gitHead": "c3d97ac9279343501fd5aad1fd673b7c656bfb3c",
+      "sourceFingerprint": "sha256:952a8d527eae77399be904e08760560de208c5a1d207bdb0cdbc15cc8a0514e4"
+    },
+    "/openwiki/pqc/azure/cosmos-db.md": {
+      "pageVersion": "sha256:ec4cdfc900e21eefdae162f2355ee3173a538449abc7fb3b45b22cace29dcb74",
+      "completedBy": "antigravity",
+      "completedRunId": "8e30222f-f6c5-405c-9e34-d9aeae6745fe",
+      "gitHead": "c3d97ac9279343501fd5aad1fd673b7c656bfb3c",
+      "sourceFingerprint": "sha256:952a8d527eae77399be904e08760560de208c5a1d207bdb0cdbc15cc8a0514e4"
+    },
+    "/openwiki/pqc/azure/data-explorer-eventhubs.md": {
+      "pageVersion": "sha256:f074f60789791a25bf72f38c5a1285d76329ad7d32d3c34eba795266e9ac1de4",
+      "completedBy": "antigravity",
+      "completedRunId": "8e30222f-f6c5-405c-9e34-d9aeae6745fe",
+      "gitHead": "c3d97ac9279343501fd5aad1fd673b7c656bfb3c",
+      "sourceFingerprint": "sha256:952a8d527eae77399be904e08760560de208c5a1d207bdb0cdbc15cc8a0514e4"
+    },
+    "/openwiki/pqc/azure/data-factory.md": {
+      "pageVersion": "sha256:6e7eb2a83d91ef1ad82efba2f40bca5f2ed158e2f5bc2d2ad8765e9e9e9a021e",
+      "completedBy": "antigravity",
+      "completedRunId": "8e30222f-f6c5-405c-9e34-d9aeae6745fe",
+      "gitHead": "c3d97ac9279343501fd5aad1fd673b7c656bfb3c",
+      "sourceFingerprint": "sha256:952a8d527eae77399be904e08760560de208c5a1d207bdb0cdbc15cc8a0514e4"
+    },
+    "/openwiki/pqc/azure/fabric-synapse.md": {
+      "pageVersion": "sha256:c1caff2808d8085c76a350d13969c3e3390769bcf707cdf9f9bda15657631111",
+      "completedBy": "antigravity",
+      "completedRunId": "8e30222f-f6c5-405c-9e34-d9aeae6745fe",
+      "gitHead": "c3d97ac9279343501fd5aad1fd673b7c656bfb3c",
+      "sourceFingerprint": "sha256:952a8d527eae77399be904e08760560de208c5a1d207bdb0cdbc15cc8a0514e4"
+    },
+    "/openwiki/pqc/azure/managed-redis.md": {
+      "pageVersion": "sha256:8f74a0145f8b4abbb1c1f71cd11d202bfd9a8860f6f9377bf1cf8d56c0b1a6ef",
+      "completedBy": "antigravity",
+      "completedRunId": "8e30222f-f6c5-405c-9e34-d9aeae6745fe",
+      "gitHead": "c3d97ac9279343501fd5aad1fd673b7c656bfb3c",
+      "sourceFingerprint": "sha256:952a8d527eae77399be904e08760560de208c5a1d207bdb0cdbc15cc8a0514e4"
+    },
+    "/openwiki/pqc/azure/mysql.md": {
+      "pageVersion": "sha256:310d1b020975143e7f17b49562af9bacd7d2ae98d0df8854e5c7f44d66501d45",
+      "completedBy": "antigravity",
+      "completedRunId": "8e30222f-f6c5-405c-9e34-d9aeae6745fe",
+      "gitHead": "c3d97ac9279343501fd5aad1fd673b7c656bfb3c",
+      "sourceFingerprint": "sha256:952a8d527eae77399be904e08760560de208c5a1d207bdb0cdbc15cc8a0514e4"
+    },
+    "/openwiki/pqc/azure/postgresql.md": {
+      "pageVersion": "sha256:27c2d37f9ad5c6f36d4a1cb335b0319d6dbe3142068b6fbf63a83cb54f78f0c2",
+      "completedBy": "antigravity",
+      "completedRunId": "8e30222f-f6c5-405c-9e34-d9aeae6745fe",
+      "gitHead": "c3d97ac9279343501fd5aad1fd673b7c656bfb3c",
+      "sourceFingerprint": "sha256:952a8d527eae77399be904e08760560de208c5a1d207bdb0cdbc15cc8a0514e4"
+    },
+    "/openwiki/pqc/azure/storage.md": {
+      "pageVersion": "sha256:b2810b5f8b85bd1c98993d06227160bfc6bf530b611d7da7ecce82e3b5b9eae2",
+      "completedBy": "antigravity",
+      "completedRunId": "8e30222f-f6c5-405c-9e34-d9aeae6745fe",
+      "gitHead": "c3d97ac9279343501fd5aad1fd673b7c656bfb3c",
+      "sourceFingerprint": "sha256:952a8d527eae77399be904e08760560de208c5a1d207bdb0cdbc15cc8a0514e4"
+    },
+    "/openwiki/pqc/enterprise/databricks-uc.md": {
+      "pageVersion": "sha256:b3ed6607959696c9ee991595cabc8f3d90b1c8777bf4f6bb7af422cf8941cf26",
+      "completedBy": "antigravity",
+      "completedRunId": "8e30222f-f6c5-405c-9e34-d9aeae6745fe",
+      "gitHead": "c3d97ac9279343501fd5aad1fd673b7c656bfb3c",
+      "sourceFingerprint": "sha256:952a8d527eae77399be904e08760560de208c5a1d207bdb0cdbc15cc8a0514e4"
+    },
+    "/openwiki/pqc/enterprise/mongodb-atlas.md": {
+      "pageVersion": "sha256:82b27a5730db82d176e17a27ae372bff573a110422051826c5c7b6070abd8253",
+      "completedBy": "antigravity",
+      "completedRunId": "8e30222f-f6c5-405c-9e34-d9aeae6745fe",
+      "gitHead": "c3d97ac9279343501fd5aad1fd673b7c656bfb3c",
+      "sourceFingerprint": "sha256:952a8d527eae77399be904e08760560de208c5a1d207bdb0cdbc15cc8a0514e4"
+    },
+    "/openwiki/pqc/enterprise/oracle-database.md": {
+      "pageVersion": "sha256:7a392f3170cad98f0151f3035ea3f9912153edf49021c009b724a9553d29d649",
+      "completedBy": "antigravity",
+      "completedRunId": "8e30222f-f6c5-405c-9e34-d9aeae6745fe",
+      "gitHead": "c3d97ac9279343501fd5aad1fd673b7c656bfb3c",
+      "sourceFingerprint": "sha256:952a8d527eae77399be904e08760560de208c5a1d207bdb0cdbc15cc8a0514e4"
+    },
+    "/openwiki/pqc/enterprise/snowflake.md": {
+      "pageVersion": "sha256:577a524be4bad5aeb6c9753bded53a7cbe5c3bf3ac1b1207dee0121760343443",
+      "completedBy": "antigravity",
+      "completedRunId": "8e30222f-f6c5-405c-9e34-d9aeae6745fe",
+      "gitHead": "c3d97ac9279343501fd5aad1fd673b7c656bfb3c",
+      "sourceFingerprint": "sha256:952a8d527eae77399be904e08760560de208c5a1d207bdb0cdbc15cc8a0514e4"
+    },
+    "/openwiki/pqc/enterprise/sql-server.md": {
+      "pageVersion": "sha256:6de757b63140f5612979284d77d9e80b3a831448ddf9517cb1e7d669c947b02f",
+      "completedBy": "antigravity",
+      "completedRunId": "8e30222f-f6c5-405c-9e34-d9aeae6745fe",
+      "gitHead": "c3d97ac9279343501fd5aad1fd673b7c656bfb3c",
+      "sourceFingerprint": "sha256:952a8d527eae77399be904e08760560de208c5a1d207bdb0cdbc15cc8a0514e4"
+    },
+    "/openwiki/pqc/enterprise/ssis.md": {
+      "pageVersion": "sha256:5dd0e6d7edce51d5f88a5a96854dd0be47ba7014bca1d1488ba484cfe724930c",
+      "completedBy": "antigravity",
+      "completedRunId": "8e30222f-f6c5-405c-9e34-d9aeae6745fe",
+      "gitHead": "c3d97ac9279343501fd5aad1fd673b7c656bfb3c",
+      "sourceFingerprint": "sha256:952a8d527eae77399be904e08760560de208c5a1d207bdb0cdbc15cc8a0514e4"
+    },
+    "/openwiki/pqc/enterprise/ssrs.md": {
+      "pageVersion": "sha256:bcecb228325ac504c7176c887bda320ca010257250c761a28c7d34a3db78f1e9",
+      "completedBy": "antigravity",
+      "completedRunId": "8e30222f-f6c5-405c-9e34-d9aeae6745fe",
+      "gitHead": "c3d97ac9279343501fd5aad1fd673b7c656bfb3c",
+      "sourceFingerprint": "sha256:952a8d527eae77399be904e08760560de208c5a1d207bdb0cdbc15cc8a0514e4"
+    },
+    "/openwiki/pqc/enterprise/valkey.md": {
+      "pageVersion": "sha256:52a2ae3e4bcc708e0553c727f4f8ab390d437e5709d47f1646ff942fa4647a99",
+      "completedBy": "antigravity",
+      "completedRunId": "8e30222f-f6c5-405c-9e34-d9aeae6745fe",
+      "gitHead": "c3d97ac9279343501fd5aad1fd673b7c656bfb3c",
+      "sourceFingerprint": "sha256:952a8d527eae77399be904e08760560de208c5a1d207bdb0cdbc15cc8a0514e4"
+    },
+    "/openwiki/pqc/gcp/alloydb.md": {
+      "pageVersion": "sha256:dd97f6f9e7463de30cd350b85b3727e8a44ecbd6b238fcb0642b88fba498ea1c",
+      "completedBy": "antigravity",
+      "completedRunId": "8e30222f-f6c5-405c-9e34-d9aeae6745fe",
+      "gitHead": "c3d97ac9279343501fd5aad1fd673b7c656bfb3c",
+      "sourceFingerprint": "sha256:952a8d527eae77399be904e08760560de208c5a1d207bdb0cdbc15cc8a0514e4"
+    },
+    "/openwiki/pqc/gcp/analytics-streaming.md": {
+      "pageVersion": "sha256:5093cbbc5a795db8efd42ee5aa4a3b55ff4cd181837db8b3448d2e2cb3e9a2e0",
+      "completedBy": "antigravity",
+      "completedRunId": "8e30222f-f6c5-405c-9e34-d9aeae6745fe",
+      "gitHead": "c3d97ac9279343501fd5aad1fd673b7c656bfb3c",
+      "sourceFingerprint": "sha256:952a8d527eae77399be904e08760560de208c5a1d207bdb0cdbc15cc8a0514e4"
+    },
+    "/openwiki/pqc/gcp/bigquery.md": {
+      "pageVersion": "sha256:76cde30e49f27c13f622c01c9f5cac2ef332c5c9e06e5f3be157d8296e9475de",
+      "completedBy": "antigravity",
+      "completedRunId": "8e30222f-f6c5-405c-9e34-d9aeae6745fe",
+      "gitHead": "c3d97ac9279343501fd5aad1fd673b7c656bfb3c",
+      "sourceFingerprint": "sha256:952a8d527eae77399be904e08760560de208c5a1d207bdb0cdbc15cc8a0514e4"
+    },
+    "/openwiki/pqc/gcp/bigtable.md": {
+      "pageVersion": "sha256:c6a8e57694e25a165e623ba385ba9cae5d77341f4f670b8879e0813e7c9adba0",
+      "completedBy": "antigravity",
+      "completedRunId": "8e30222f-f6c5-405c-9e34-d9aeae6745fe",
+      "gitHead": "c3d97ac9279343501fd5aad1fd673b7c656bfb3c",
+      "sourceFingerprint": "sha256:952a8d527eae77399be904e08760560de208c5a1d207bdb0cdbc15cc8a0514e4"
+    },
+    "/openwiki/pqc/gcp/cloud-sql.md": {
+      "pageVersion": "sha256:5716917674288e6fe1dc989d22150583185d67e7d462720a04669f6243fc7a39",
+      "completedBy": "antigravity",
+      "completedRunId": "8e30222f-f6c5-405c-9e34-d9aeae6745fe",
+      "gitHead": "c3d97ac9279343501fd5aad1fd673b7c656bfb3c",
+      "sourceFingerprint": "sha256:952a8d527eae77399be904e08760560de208c5a1d207bdb0cdbc15cc8a0514e4"
+    },
+    "/openwiki/pqc/gcp/cloud-storage.md": {
+      "pageVersion": "sha256:78cc9c67861e5894c327b859431e54e5319ee94ab9669e518741c1536e961384",
+      "completedBy": "antigravity",
+      "completedRunId": "8e30222f-f6c5-405c-9e34-d9aeae6745fe",
+      "gitHead": "c3d97ac9279343501fd5aad1fd673b7c656bfb3c",
+      "sourceFingerprint": "sha256:952a8d527eae77399be904e08760560de208c5a1d207bdb0cdbc15cc8a0514e4"
+    },
+    "/openwiki/pqc/gcp/firestore.md": {
+      "pageVersion": "sha256:b9c35b03db77f56b55358b91d1484e2aa3bae039b10c32230584af35c77f174c",
+      "completedBy": "antigravity",
+      "completedRunId": "8e30222f-f6c5-405c-9e34-d9aeae6745fe",
+      "gitHead": "c3d97ac9279343501fd5aad1fd673b7c656bfb3c",
+      "sourceFingerprint": "sha256:952a8d527eae77399be904e08760560de208c5a1d207bdb0cdbc15cc8a0514e4"
+    },
+    "/openwiki/pqc/gcp/memorystore.md": {
+      "pageVersion": "sha256:d85ee94b6442fce6783472ef7587658860a5817f3e280f54401a74544ad75cb7",
+      "completedBy": "antigravity",
+      "completedRunId": "8e30222f-f6c5-405c-9e34-d9aeae6745fe",
+      "gitHead": "c3d97ac9279343501fd5aad1fd673b7c656bfb3c",
+      "sourceFingerprint": "sha256:952a8d527eae77399be904e08760560de208c5a1d207bdb0cdbc15cc8a0514e4"
+    },
+    "/openwiki/pqc/gcp/spanner.md": {
+      "pageVersion": "sha256:631eafd08c98893f46e9cadcb7ae204836919233f06eeac9de25502dc8ff7df7",
+      "completedBy": "antigravity",
+      "completedRunId": "8e30222f-f6c5-405c-9e34-d9aeae6745fe",
+      "gitHead": "c3d97ac9279343501fd5aad1fd673b7c656bfb3c",
+      "sourceFingerprint": "sha256:952a8d527eae77399be904e08760560de208c5a1d207bdb0cdbc15cc8a0514e4"
+    },
+    "/openwiki/pqc/standard.md": {
+      "pageVersion": "sha256:39759624dab30f6c6d24fa81fe521636505ca583ec7b8057dec3a82bb41875ab",
+      "completedBy": "antigravity",
+      "completedRunId": "8e30222f-f6c5-405c-9e34-d9aeae6745fe",
+      "gitHead": "c3d97ac9279343501fd5aad1fd673b7c656bfb3c",
+      "sourceFingerprint": "sha256:952a8d527eae77399be904e08760560de208c5a1d207bdb0cdbc15cc8a0514e4"
+    },
+    "/openwiki/quickstart.md": {
+      "pageVersion": "sha256:b272be9bc26b6feeac9e054b64190ce82b26781996b3abbfbca89c4d02ec0ba2",
+      "completedBy": "antigravity",
+      "completedRunId": "8e30222f-f6c5-405c-9e34-d9aeae6745fe",
+      "gitHead": "c3d97ac9279343501fd5aad1fd673b7c656bfb3c",
+      "sourceFingerprint": "sha256:952a8d527eae77399be904e08760560de208c5a1d207bdb0cdbc15cc8a0514e4"
+    }
+  }
+}

@@ -97,3 +97,10 @@ Verbs: `ingest`, `query`, `lint`, `update`, `compose`, `restructure`
 - Expanded `wiki/pqc-sop-oracle-database.md` (`SOP-PQC-ORACLE-001`) with Oracle 19c RU 19.32+ Next-Generation Cryptographic Provider (`set_crypto_provider.py next-generation`), `ML-DSA-44/65/87` + JDK 24 `orapki` workflow, `TLS_KEY_EXCHANGE_GROUPS = (hybrid, ml-kem, ec)`, GoldenGate 21c/23ai Microservices TLS 1.3, Data Guard, Data Pump `AES256`, Exadata, OKV, Autonomous DB, and Oracle Database@AWS
 - Expanded `wiki/pqc-sop-sql-server.md` (`SOP-DATA-PQC-SQLSERVER-001`) with SQL Server 2025 Azure Arc Entra Managed Identity for passwordless EKM/AKV & Native PolyBase (Parquet/CSV/Delta), RSA OAEP padding, Service Broker AES endpoints, SSAS (Tabular/Multidimensional + IIS/WS2025 Schannel), SQL Server on Containers/Kubernetes, and CLI tooling (`sqlcmd` Go v1.8+, `bcp` v18.4+, SSMS 21+)
 - Updated `wiki/pqc-data-platform-standard.md`, `wiki/index.md`, `wiki/overview.md`, and `CLAUDE.md` (now 27 PQC docs: 1 standard + 26 platform SOPs); verified 0 broken links and 0 orphan pages
+
+## [2026-12-13] restructure | Migrate Wiki to OpenWiki (OKF v0.2) & GitHub Pages
+- Adopted the OpenWiki 0.9.0 architecture modeled on `sivadotblog/openwiki`
+- Migrated all 61 content pages from flat `wiki/` into hierarchical `openwiki/` domains: `openwiki/pqc/` (`standard.md`, `gcp/` [9], `azure/` [9], `enterprise/` [8]), `openwiki/leadership/` (`humor/` [17], `credibility/` [12]), and `openwiki/ai-models/` [4]
+- Generated OKF v0.2 `index.md` catalogs (9), `openwiki/quickstart.md`, `.last-update.json`, `.page-manifest.json`, and rewrote all relative cross-links across the hierarchy (0 broken links)
+- Added `AGENTS.md`, `.github/workflows/pages.yml` (`npx --yes openwiki@0.9.0 visualize openwiki --export _site`), and `.github/workflows/openwiki-update.yml`
+- Updated `Readme.md`, `CLAUDE.md`, and `.gitignore` (ignoring `.DS_Store`, `_site/`, and `openwiki/.run.json`); removed superseded flat `wiki/` directory
