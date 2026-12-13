@@ -145,10 +145,10 @@ When the user asks for a health check:
 > gives the LLM context about the subject matter so it can ingest, link, and
 > synthesize intelligently.
 
-This wiki covers **executive-leadership skills**, distilled from Cornell courses, plus a
-third topic area on working effectively with Claude/Fable for agentic coding. Each topic
-has a "playbook"-style page for applying its principles to a specific situation the user
-provides:
+This wiki covers **executive-leadership skills**, distilled from Cornell courses, plus
+technical domains on working effectively with Claude/Fable for agentic coding and
+**Post-Quantum Cryptography (PQC) readiness for enterprise data platforms**. Each topic
+has a playbook- or standard-style entry point:
 
 **1. Effective Humor (CAS551)** — using humor as a deliberate tool of influence,
 persuasion, tension-breaking, and damage control. Built on **Cicero** (practitioner) and
@@ -179,10 +179,18 @@ review), pick the matching technique from the
 [Fable Prompting Techniques](wiki/fable-prompting-techniques.md) and adapt the matching
 example from the [Prompt Library](wiki/prompt-library.md).
 
+**4. Post-Quantum Cryptography (PQC) for Enterprise Data Platforms** — normative
+compliance standard (`STD-DATA-PQC-001`) and 26 platform-specific SOPs covering all GCP
+and Azure data platforms plus Snowflake, Databricks Unity Catalog, Oracle Database,
+Microsoft SQL Server, SSIS, SSRS, MongoDB Atlas, and Valkey. *Intended use:* start from
+[Enterprise PQC Standard for Data Platforms](wiki/pqc-data-platform-standard.md) to
+classify `COMPLIANT` vs. `TRANSITIONAL` vs. `NON-COMPLIANT` posture across `PQC-T/R/K/I/A`
+controls, then route to the matching `wiki/pqc-sop-*.md` runbook for discovery, gap
+analysis, wave planning, execution, verification, and user/app team FAQs.
+
 **Shared discipline (topics 1–2):** both leadership topics converge on an
 **apology-first, own-it-clearly** approach to recovery (see the user feedback memory on
-clean, apology-first messaging). Topic 3 is an unrelated domain (working with an AI
-coding agent rather than people).
+clean, apology-first messaging). Topics 3 and 4 are separate technical domains.
 
 ## Important Rules
 
